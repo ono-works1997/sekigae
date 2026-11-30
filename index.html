@@ -521,10 +521,10 @@
     // 初期化処理
     window.addEventListener('DOMContentLoaded', () => {
       loadState();
-      if (appState.students.length === 0) {
+      //if (appState.students.length === 0) {
         // 初回起動時はサンプル35名を自動セットしてすぐ触れる状態にする
-        loadSampleData(true);
-      }
+       // loadSampleData(true);
+     //}
       syncInputsFromState();
       renderAll();
       updatePrintDate();
